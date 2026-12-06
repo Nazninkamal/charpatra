@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>সংবাদকক্ষ | নোয়াখালীর চরপত্র</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;700&amp;family=Noto+Serif+Bengali:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/01-tokens.css">
+  <link rel="stylesheet" href="css/02-structure.css">
+  <link rel="stylesheet" href="css/03-editorial.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">মূল লেখায় যাও</a>
+  <header class="site-header page-width">
+    <p class="masthead"><a href="index.html">নোয়াখালীর চরপত্র</a></p>
+    <p class="tagline">নদী, চর আর মানুষের দিনলিপি</p>
+    <p class="edition">প্রথম সংস্করণ <span aria-hidden="true">·</span> উপকূল সংখ্যা <span aria-hidden="true">·</span> <time datetime="2026-12-06">৬ ডিসেম্বর ২০২৬</time></p>
+    <input class="menu-toggle" type="checkbox" id="site-menu" aria-controls="site-nav">
+    <label class="menu-label" for="site-menu">প্রধান মেনু</label>
+    <nav class="site-nav" id="site-nav" aria-label="প্রধান নেভিগেশন">
+      <ul>
+        <li><a href="index.html">প্রথম পাতা</a></li>
+        <li><a href="desks.html">সংবাদ বিভাগ</a></li>
+        <li><a href="story.html">প্রতিবেদন</a></li>
+        <li><a href="newsroom.html" aria-current="page">সংবাদকক্ষ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="page-width" id="main-content" tabindex="-1">
+    <h1>সংবাদকক্ষ</h1>
+    <p class="feature-deck">নোয়াখালীর উপকূলের খবর আমরা কীভাবে বাছি, যাচাই করি ও সংশোধন করি।</p>
+
+    <div class="newsroom-grid">
+      <section aria-labelledby="staff-heading">
+        <h2 id="staff-heading">সম্পাদকীয় দল</h2>
+        <p>শিক্ষা প্রকল্পে দায়িত্ব অনুযায়ী দলের পরিচয়।</p>
+        <ul class="staff-list">
+          <li>
+            <h3>সম্পাদকীয় ডেস্ক</h3>
+            <span class="role-badge">সম্পাদনা</span>
+            <p>প্রতিবেদনের বিষয় বাছাই, শিরোনাম ও ভাষা সম্পাদনা।</p>
+          </li>
+          <li>
+            <h3>প্রতিবেদন ডেস্ক</h3>
+            <span class="role-badge">তথ্য যাচাই</span>
+            <p>স্থান, তারিখ ও তথ্যসূত্র মিলিয়ে প্রকাশের জন্য লেখা প্রস্তুত করা।</p>
+          </li>
+          <li>
+            <h3>ছবি ডেস্ক</h3>
+            <span class="role-badge">ছবি ও ক্রেডিট</span>
+            <p>ছবির অনুমতি, স্থান, ক্যাপশন ও আলোকচিত্রীর নাম যাচাই।</p>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="ethics-heading">
+        <h2 id="ethics-heading">প্রকাশনার নীতিমালা</h2>
+        <dl class="ethics-list">
+          <dt>সূত্র ও যাচাই</dt>
+          <dd>স্থান, তারিখ ও সংখ্যার উৎস উল্লেখ করি। অন্য সংবাদমাধ্যমের তথ্য ব্যবহার করলে মূল প্রতিবেদনের লিংক দিই।</dd>
+          <dt>মতামতের পরিচয়</dt>
+          <dd>সম্পাদকীয় ও পাঠকের মতামত আলাদা চিহ্ন দিয়ে প্রকাশ করি।</dd>
+          <dt>সংশোধন</dt>
+          <dd>ভুল ধরা পড়লে প্রতিবেদনে সঠিক তথ্য যোগ করি এবং কী বদলেছে তা পাঠককে জানাই।</dd>
+          <dt>পাঠকের গোপনীয়তা</dt>
+          <dd>প্রকাশের আগে সংবেদনশীল তথ্য বাদ দিই। পাঠকের যোগাযোগের তথ্য প্রকাশের জন্য আগে সম্মতি চাই।</dd>
+        </dl>
+      </section>
+    </div>
+
+    <section class="reader-section" aria-labelledby="reader-heading">
+      <h2 id="reader-heading" tabindex="-1">পাঠকের চিঠি ও খবরের সূত্র</h2>
+      <p id="reader-note">এটি একটি পরীক্ষামূলক ফর্ম। লেখা পাঠানো বা সংরক্ষণ করা হয় না। পরীক্ষার জন্য নমুনা তথ্য ব্যবহার করো।</p>
+      <!-- Demo controls omit name attributes so the browser does not serialize their values. -->
+      <form class="reader-form" action="newsroom.html#tip-confirmation" method="get" aria-describedby="reader-note">
+        <div class="reader-field">
+          <label for="reader-name">নাম (আবশ্যক)</label>
+          <input id="reader-name" type="text" required minlength="2" maxlength="80" placeholder="নমুনা নাম">
+        </div>
+        <div class="reader-field">
+          <label for="reader-email">ইমেইল (আবশ্যক)</label>
+          <input id="reader-email" type="email" required maxlength="254" placeholder="reader@example.com">
+        </div>
+        <div class="reader-field">
+          <label for="reader-kind">লেখার ধরন (আবশ্যক)</label>
+          <select id="reader-kind" required>
+            <option value="">একটি ধরন বেছে নাও</option>
+            <option value="letter">পাঠকের চিঠি</option>
+            <option value="tip">খবরের সূত্র</option>
+            <option value="correction">সংশোধনের অনুরোধ</option>
+          </select>
+        </div>
+        <div class="reader-field">
+          <label for="reader-message">তোমার বার্তা (আবশ্যক)</label>
+          <textarea id="reader-message" rows="5" required minlength="20" maxlength="1200"
+            placeholder="কী ঘটেছে, কোথায় ও কখন, তা লিখতে পারো।" aria-describedby="message-length"></textarea>
+          <span id="message-length">২০ থেকে ১২০০ অক্ষরের মধ্যে লিখো।</span>
+        </div>
+        <button class="reader-submit" type="submit">ফর্ম পরীক্ষা করো</button>
+      </form>
+    </section>
+
+    <section id="tip-confirmation" class="tip-overlay" aria-label="ফর্ম পরীক্ষার ফল">
+      <div class="tip-panel" role="dialog" aria-labelledby="tip-title" aria-describedby="tip-note">
+        <h2 id="tip-title">ফর্মের তথ্য গ্রহণযোগ্য</h2>
+        <p id="tip-note">আবশ্যক ঘরগুলো পূরণ হয়েছে। এটি পরীক্ষামূলক ফর্ম, তাই কোনো বার্তা পাঠানো হয়নি।</p>
+        <a href="#reader-heading">ফর্মে ফিরে যাও</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer page-width">
+    <p>নোয়াখালীর চরপত্র</p>
+    <a href="newsroom.html">সংবাদকক্ষ</a>
+  </footer>
+</body>
+</html>

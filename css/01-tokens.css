@@ -1,0 +1,22 @@
+:root {
+  --paper: #f4e9d8;
+  --ink: #2f241e;
+  --accent: #943f2b;
+  --form-valid: #376248;
+  --overlay-shade: rgb(47 36 30 / 70%);
+  --rule: #b9a48f;
+  --font-heading: "Noto Serif Bengali", serif;
+  --font-body: "Noto Sans Bengali", sans-serif;
+  --text-small: 0.875rem;
+  --text-body: 1rem;
+  --text-heading: clamp(1.6rem, 3.5vw, 2.75rem);
+  --text-masthead: clamp(2rem, 7vw, 5rem);
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --page-width: 76rem;
+  --corner-radius: 0.25rem;
+  --text-lead: clamp(1.8rem, 4vw, 3.25rem);
+  --ticker-duration: 20s;
+}
