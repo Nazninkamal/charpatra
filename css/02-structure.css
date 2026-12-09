@@ -100,9 +100,15 @@ main {
   padding-block: var(--space-sm);
 }
 
+.desk-card .news-photo {
+  margin: 0;
+}
+
 .desk-card-wide {
   grid-column: 1 / -1;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: start;
+  gap: var(--space-md);
 }
 
 @media (max-width: 48rem) {
